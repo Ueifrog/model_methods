@@ -1,7 +1,11 @@
 # Идентификация параметров ПИД-регулятора с помощью алгоритма роя частиц (PSO)
 
-[![Streamlit App](https://modelmethods-t3vtnwetun7vfyjby3rvgx.streamlit.app/)]
-[![VK Video](https://vkvideo.ru/video-238830540_456239017)]
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://modelmethods-t3vtnwetun7vfyjby3rvgx.streamlit.app/)
+[![VK Video](https://img.shields.io/badge/Смотреть_видео-VK-blue?logo=vk)](https://vkvideo.ru/video-238830540_456239017)
+
+
+
+
 
 Интерактивное веб-приложение для автоматизированной настройки ПИД-регулятора нелинейной динамической системы. Проект демонстрирует превосходство стохастических методов оптимизации (алгоритм PSO) над ручным интуитивным подбором параметров.
 
